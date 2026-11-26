@@ -6,15 +6,15 @@ AI'ın kendi raporuna güvenmeyin; ekranlara **siz** bakın.
 
 | # | Madde | Tur 1 | Tur 2 | Tur 3 |
 | --- | --- | --- | --- | --- |
-| 1 | **Hiyerarşi:** Her ekranda gözün ilk gittiği tek bir şey var. |1| | |
-| 2 | **Ana aksiyon:** Her ekranda ne yapmam gerektiği 2 saniyede belli. | 0| | |
-| 3 | **Kontrast:** Metinler **iki temada da** rahat okunuyor (4.5:1, [kontrol et](https://webaim.org/resources/contrastchecker/)). |1| | |
-| 4 | **Renk:** Gri tonlar taşıyor; vurgu rengi sadece seçili / güncel olanda. |1 | | |
+| 1 | **Hiyerarşi:** Her ekranda gözün ilk gittiği tek bir şey var. |1| 2| |
+| 2 | **Ana aksiyon:** Her ekranda ne yapmam gerektiği 2 saniyede belli. | 0| 2| |
+| 3 | **Kontrast:** Metinler **iki temada da** rahat okunuyor (4.5:1, [kontrol et](https://webaim.org/resources/contrastchecker/)). |1|1 | |
+| 4 | **Renk:** Gri tonlar taşıyor; vurgu rengi sadece seçili / güncel olanda. |1 |1 | |
 | 5 | **Tipografi:** Tek aile, en fazla 5 boyut, rakamlar sütunda hizalı. |2| | |
-| 6 | **Boşluk:** Ait olan şeyler yakın, gruplar arası nefes alıyor. |1 | | |
-| 7 | **Tıklama ve durumlar:** Butonlar rahat tıklanır (ana buton ≥ 44px); hover, odak ve boş/hata durumları var. |1| | |
-| 8 | **Form:** Alanların görünür etiketi var, hata durumu düşünülmüş. |2| | |
-| 9 | **Özgünlük:** "AI yaptı" belli değil (gradient, emoji ikon, her şey ortalı vb. yok). | 1| | |
+| 6 | **Boşluk:** Ait olan şeyler yakın, gruplar arası nefes alıyor. |2| 1| |
+| 7 | **Tıklama ve durumlar:** Butonlar rahat tıklanır (ana buton ≥ 44px); hover, odak ve boş/hata durumları var. |1| 1| |
+| 8 | **Form:** Alanların görünür etiketi var, hata durumu düşünülmüş. |1|1 | |
+| 9 | **Özgünlük:** "AI yaptı" belli değil (gradient, emoji ikon, her şey ortalı vb. yok). | 1| 2| |
 | 10 | **Persona:** Bu tasarım DESIGN.md'deki kişiye gerçekten uygun. || | |
 | | **Toplam (20)** | | | |
 
@@ -30,9 +30,10 @@ Tur 2'de en düşük puan alan 3 madde için AI'a **somut** geri bildirim verin.
 
 Yazdığınız geri bildirimler:
 
-1. TODO
-2. TODO
-3. TODO
+1. kat planinda butun masalar degil bos masalar gorunsun 
+2. acik modda renkler gri degil daha koyu renk yap vurgulari belirgin yap,rezerve et buttonu daha belirgin renkde temayla uyumlu olsun(soft renk tercih et)
+3. rezarvasyonlarim kisminda soyle olsun degistirme secenegi olsun ayni rezarvasyon ayni saat ama mesela zemin kata gecmek isteyen olursa ona degistire bilsin
+
 
 ## Tur 3: Skill'e işleyin
 
