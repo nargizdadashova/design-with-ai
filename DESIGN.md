@@ -11,16 +11,16 @@
 
 Uygulamayı kim kullanıyor? Tek bir gerçekçi kişi yazın.
 
-- **İsim, yaş, bölüm:** TODO (örn. Ece, 21, İşletme 3. sınıf)
-- **Ne istiyor:** TODO (örn. ay sonunda ev arkadaşlarıyla tartışmadan hesaplaşmak)
-- **Ne onu rahatsız ediyor:** TODO (örn. kimin neyi ödediğini WhatsApp'ta geriye kaydırarak aramak)
-- **Uygulamayı ne zaman açıyor:** TODO (örn. marketten dönünce ve ay sonunda, dizüstünde)
+- **İsim, yaş, bölüm:** Seyida,19,Bilgisayar mühendisliği
+- **Ne istiyor:** kutuphaneye gitmeden bos yer var mi kontrol edebilmek.
+- **Ne onu rahatsız ediyor:** kutuphanede bos yer bulamamak
+- **Uygulamayı ne zaman açıyor:** sinav haftasinda,dizustunde
 
 ## 2. Ton
 
 Uygulama nasıl hissettirmeli? **3 kelime** seçin.
-
-TODO (örn. net, sakin, güvenilir)
+ 
+huzurlu,planli,kullanilir
 
 Ve **olmaması gereken** 1 kelime: TODO (örn. çocuksu)
 
@@ -30,11 +30,11 @@ Her satırda bir seçenek yazın ya da `AI seçsin` bırakın. Bütün kombinasy
 
 | Ayar | Seçenekler | Seçiminiz |
 | --- | --- | --- |
-| Açılış teması | `koyu` · `açık` (ikisi de yapılır) | TODO |
-| Nötr ton | `neutral` · `warm` (sıcak) · `cool` (soğuk) | AI seçsin |
-| Vurgu rengi | `blue` · `green` · `amber` · `coral` · `teal` · `mono` | AI seçsin |
-| Köşe şekli | `sharp` (keskin) · `soft` (yumuşak) · `round` (yuvarlak) | AI seçsin |
-| Yoğunluk | `compact` (sıkı) · `comfortable` (rahat) | AI seçsin |
+| Açılış teması | `koyu` · `açık` (ikisi de yapılır) | açık | 
+| Nötr ton | `neutral` · `warm` (sıcak) · `cool` (soğuk) | warm |
+| Vurgu rengi | `blue` · `green` · `amber` · `coral` · `teal` · `mono` | amber|
+| Köşe şekli | `sharp` (keskin) · `c` (yumuşak) · `round` (yuvarlak) | round |
+| Yoğunluk | `compact` (sıkı) · `comfortable` (rahat) |compact|
 | Font | Geist · IBM Plex Sans · Manrope · Instrument Sans · Figtree · Schibsted Grotesk | AI seçsin |
 
 Vurgu rengi küçük işaretlerde kullanılır (seçili satırın kenarı, canlı nokta, son veri). Hiçbir zaman bir satırı ya da paneli boyamaz. Gölge yok; derinlik katman ve ince çizgiyle verilir.
@@ -45,8 +45,8 @@ Listede olmayan bir renk isterseniz hex kodunu yazın ve iki temada kontrastın�
 
 Beğendiğiniz 1–2 uygulama veya site ve **neyini** beğendiğiniz:
 
-- TODO (örn. Splitwise: kimin kime borçlu olduğunu tek satırda göstermesi)
+- Kütüphanenin şu an yüzde kaç dolu (veya boş) olduğunu tek bakışta, büyük bir yüzde rakamıyla göstermesi
 
 ## 5. Kesinlikle olmasın
 
-- TODO (örn. mor gradient, emoji ikon)
+- mor gradient, emoji ikon
